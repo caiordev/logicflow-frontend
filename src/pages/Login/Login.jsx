@@ -183,7 +183,7 @@ function Login() {
               textAlign="center"
               sx={{ mb: 4 }}
             >
-              Entre com suas credenciais para continuar
+              Entre com suas credenciais para continuar.
             </Typography>
 
             {error && (
